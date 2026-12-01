@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>Sweet
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>untukmu yang aku cintai</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Audio Latar -->
+    <audio id="bg-music" loop>
+        <source src="musik.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Teks Vertikal Margin Kiri -->
+    <div class="vertical-badge">ulang tahun dede ke 17</div>
+
+    <!-- LAYAR 1: IDE AWAL (background.png + Musik on Tap + Tombol Tengah) -->
+    <section id="screen-1" class="screen-initial">
+        <img src="background.png" alt="Background Awal" class="initial-bg-img">
+        <div class="initial-overlay"></div>
+
+        <div class="music-badge" id="music-hint">🎵 Ketuk layar</div>
+
+        <div class="initial-center">
+            <button id="start-btn" class="btn-start-center">sayang mamas ✨</button>
+        </div>
+    </section>
+
+    <!-- TRANSISI TUMPUKAN AWAN (awan.png dari Kanan & Kiri) -->
+    <div id="cloud-container">
+        <img src="awan.png" class="cloud left-cloud c1" alt="awan">
+        <img src="awan.png" class="cloud left-cloud c2" alt="awan">
+        <img src="awan.png" class="cloud left-cloud c3" alt="awan">
+        <img src="awan.png" class="cloud right-cloud c4" alt="awan">
+        <img src="awan.png" class="cloud right-cloud c5" alt="awan">
+        <img src="awan.png" class="cloud right-cloud c6" alt="awan">
+    </div>
+
+    <!-- LAYAR 2: PINKY BERSIH + KUE (balon.png) + KONTEN SCROLL FOTO + TOMBOL KEMBALI -->
+    <main id="screen-2" class="second-world">
+        <!-- Sticky Navbar -->
+        <header class="navbar" id="navbar">
+            <div class="nav-container">
+                <button class="btn-login" id="login-btn">buat akun</button>
+            </div>
+        </header>
+
+        <!-- Hiasan Lucu Mengambang -->
+        <div class="decorations">
+            <span class="deco d1">🌸</span>
+            <span class="deco d2">✨</span>
+            <span class="deco d3">🎀</span>
+            <span class="deco d4">💖</span>
+            <span class="deco d5">🍓</span>
+            <span class="deco d6">⭐</span>
+        </div>
+
+        <!-- Bagian Atas Layar 2: Kue Interaktif + Balon (balon.png) Kiri & Kanan -->
+        <section class="cake-stage-section" id="cake-tap-area">
+            <div class="celebration-stage">
+                <img src="balon.png" class="balloon left-balloon" alt="Balon Kiri">
+
+                <div class="cake-wrapper" id="cake-wrapper">
+                    <!-- Ilustrasi Kue Ulang Tahun Bawaan (SVG) -->
+                    <svg id="cake-svg" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg">
+                        <ellipse cx="110" cy="188" rx="88" ry="16" fill="#ffffff" stroke="#f3c6d3" stroke-width="3"/>
+                        <ellipse cx="110" cy="185" rx="75" ry="11" fill="#ffe6ee"/>
+                        <rect x="42" y="132" width="136" height="50" rx="14" fill="#ffb3c6"/>
+                        <rect x="42" y="152" width="136" height="10" fill="#fff5f8"/>
+                        <rect x="58" y="88" width="104" height="48" rx="12" fill="#ffc8dd"/>
+                        <path d="M58 98 Q58 88 70 88 L150 88 Q162 88 162 98 L162 108 Q154 118 146 108 Q138 122 130 108 Q120 118 110 108 Q100 122 90 108 Q82 118 74 108 Q64 118 58 108 Z" fill="#ffffff"/>
+                        <rect x="76" y="94" width="7" height="3" rx="1.5" transform="rotate(25 76 94)" fill="#ff4d6d"/>
+                        <rect x="105" y="92" width="7" height="3" rx="1.5" transform="rotate(-15 105 92)" fill="#ffbe0b"/>
+                        <rect x="135" y="95" width="7" height="3" rx="1.5" transform="rotate(40 135 95)" fill="#4cc9f0"/>
+                        <rect x="92" y="101" width="7" height="3" rx="1.5" transform="rotate(-30 92 101)" fill="#8338ec"/>
+                        <rect x="122" y="100" width="7" height="3" rx="1.5" transform="rotate(15 122 100)" fill="#ff758f"/>
+                        <path d="M82 88 C74 88 73 74 82 72 C91 74 90 88 82 88 Z" fill="#ff4d6d"/>
+                        <path d="M77 73 L82 76 L87 73 L82 69 Z" fill="#52b788"/>
+                        <path d="M138 88 C130 88 129 74 138 72 C147 74 146 88 138 88 Z" fill="#ff4d6d"/>
+                        <path d="M133 73 L138 76 L143 73 L138 69 Z" fill="#52b788"/>
+                        <circle cx="94" cy="122" r="3.5" fill="#592e3e"/>
+                        <circle cx="126" cy="122" r="3.5" fill="#592e3e"/>
+                        <ellipse cx="86" cy="126" rx="5" ry="3" fill="#ff8fa3" opacity="0.7"/>
+                        <ellipse cx="134" cy="126" rx="5" ry="3" fill="#ff8fa3" opacity="0.7"/>
+                        <path d="M106 123 Q110 128 114 123" stroke="#592e3e" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+                        <rect x="105" y="50" width="10" height="38" rx="4" fill="#fff0f3" stroke="#ff8fa3" stroke-width="1.5"/>
+                        <line x1="105" y1="60" x2="115" y2="55" stroke="#ff758f" stroke-width="3"/>
+                        <line x1="105" y1="70" x2="115" y2="65" stroke="#ff758f" stroke-width="3"/>
+                        <line x1="105" y1="80" x2="115" y2="75" stroke="#ff758f" stroke-width="3"/>
+                        <line x1="110" y1="45" x2="110" y2="50" stroke="#592e3e" stroke-width="2"/>
+                        <g class="candle-flame">
+                            <path d="M110 22 C102 34 103 44 110 45 C117 44 118 34 110 22 Z" fill="#ffbe0b"/>
+                            <path d="M110 30 C106 37 107 43 110 44 C113 43 114 37 110 30 Z" fill="#ffffff"/>
+                        </g>
+                    </svg>
+                </div>
+
+                <img src="balon.png" class="balloon right-balloon" alt="Balon Kanan">
+            </div>
+
+            <p id="instruction-text">diketuk yaa maniss</p>
+
+            <!-- Muncul Setelah 5x Ketuk Kue Meledak -->
+            <div id="birthday-message" class="hidden">
+                <span class="msg-badge">Natjwa Resti Aryani — 17TH</span>
+                <h2>Selamat Ulang Tahun<br> yang ke - 17! yey 🎉</h2>
+                <p>
+                    selamat ulang tahun yaa sayang, semoga dedee diumur sekarang lebih sholehah dan menjadi anak yang rajin, dan ngga cengeng.
+                </p>
+                <p>semoga dede suka yaa sama hadiahnya mamas yang sederhana ini</p>
+                <span class="scroll-cue">scroll kebawah sayang ↓</span>
+            </div>
+        </section>
+
+        <!-- SECTION 01 / RANGE OF ACTIVITIES (Foto 1, Foto 2, Foto 3) -->
+        <section id="adventure" class="adventure-section hidden-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div class="header-left">
+                        <h2>Semua Ini Adalah<br>Kenangan Kita</h2>
+                        <p class="section-desc">
+                            Merayakan usia ke-17 seperti membuka lembaran cerita baru penuh warna, keberanian, tawa, dan momen tak terlupakan sepanjang perjalanan (alias konyol awokawokawok).
+                        </p>
+                    </div>
+                    <div class="header-right">
+                        <span class="section-tag"><span class="tag-num">01</span> Kenangan dengan sikecil</span>
+                        <div class="tag-line"></div>
+                    </div>
+                </div>
+
+                <div class="cards-grid">
+                    <!-- Card 01 -> foto1.jpg -->
+                    <article class="activity-card card-1 reveal" data-delay="0">
+                        <div class="card-photo-wrap">
+                            <img src="foto1.jpeg" alt="Foto 1" class="card-photo">
+                            <div class="card-gradient-overlay"></div>
+                        </div>
+                        <span class="card-number">01</span>
+                        <div class="card-body">
+                            <h3>Dede Sok Keras</h3>
+                            <p class="card-text">
+                                Ini salah satu kenangan kita saat kita beli mie jebew di tempat langganan kita, bukankah dede lucu dengan pose sok kuatnya
+                            </p>
+                            <button class="btn-card" data-photo="foto11.jpeg" data-modal-tag="01 / Ucapan Manisku" data-modal-title="Dede Tercinta">Lihat</button>
+                        </div>
+                    </article>
+
+                    <!-- Card 02 -> foto2.jpg -->
+                    <article class="activity-card card-2 reveal" data-delay="120">
+                        <div class="card-photo-wrap">
+                            <img src="foto2.jpeg" alt="Foto 2" class="card-photo">
+                            <div class="card-gradient-overlay"></div>
+                        </div>
+                        <span class="card-number">02</span>
+                        <div class="card-body">
+                            <h3>Dede imut</h3>
+                            <p class="card-text">
+                                Ini ketika kita jaga bersama, dede sebagai pmr dan mamas sebagai lensa. Dede terlihat menggemaskan disini
+                            </p>
+                            <button class="btn-card" data-photo="foto22.jpeg" data-modal-tag="02 / Cahaya Mamas" data-modal-title="Mamas sangat sayang dede">Lihat</button>
+                        </div>
+                    </article>
+
+                    <!-- Card 03 -> foto3.jpg -->
+                    <article class="activity-card card-3 reveal" data-delay="240">
+                        <div class="card-photo-wrap">
+                            <img src="foto3.jpeg" alt="Foto 3" class="card-photo">
+                            <div class="card-gradient-overlay"></div>
+                        </div>
+                        <span class="card-number">03</span>
+                        <div class="card-body">
+                            <h3>Dede Racing</h3>
+                            <p class="card-text">
+                                Ini adalah pertama kalinya dede nyetir dengan motornya mamas, terlihat pecicilan dan menakutkan, soalnya dede sering jatuh sendiri
+                            </p>
+                            <button class="btn-card" data-photo="foto33.jpeg" data-modal-tag="03 / Dede Tercinta" data-modal-title="Dede yang paling mamas sayang">Lihat</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 02 / BROWSE OUR GALLERY (Slider foto1.jpg, foto2.jpg, foto3.jpg) -->
+        <section id="gallery" class="gallery-section hidden-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div class="header-left">
+                        <h2>Kumpulan<br>Album Lainnya</h2>
+                        <p class="section-desc">
+                            Kumpulan foto pilihan untuk merayakan hari istimewa ke-17 
+                        </p>
+                    </div>
+                    <div class="header-right">
+                        <span class="section-tag"><span class="tag-num">02</span> / galeri kenangan</span>
+                        <div class="tag-line"></div>
+                    </div>
+                </div>
+
+                <div class="gallery-showcase reveal">
+                    <div class="gallery-media">
+                        <img src="foto4.jpeg" id="gallery-img" alt="Gallery Photo">
+                    </div>
+
+                    <div class="gallery-info-panel">
+                        <div class="gallery-meta">
+                            <h3 id="gallery-title">Curhatan Sekali Liat</h3>
+                            <span class="gallery-year" id="gallery-year">17th</span>
+                        </div>
+                        <div class="gallery-divider"></div>
+                        <p class="gallery-caption" id="gallery-caption">
+                            Pertama kali mamas bertemu dedee, kupikir dede hanyalah orang lewat yang hanya membuatku tertarik sesaat. namun nyatanya mamas bisa bertahan sampai sekarang meski di pertengahan sempat putus.
+                        </p>
+                        <div class="gallery-controls">
+                            <button class="btn-card" id="gallery-expand-btn">tanggapan</button>
+                            <div class="gallery-nav-arrows">
+                                <button class="arrow-btn" id="prev-slide" aria-label="Previous">&#8592;</button>
+                                <button class="arrow-btn" id="next-slide" aria-label="Next">&#8594;</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tombol di Paling Bawah untuk Kembali Masuk ke Ide Awal -->
+                <div class="bottom-return-area reveal" data-delay="150">
+                    <p class="return-caption">Maaf yaa, hanya sebatas ini saja yang bisa mamas berikan ke dede, ga seperti lelaki yang lain <br>semoga dede menyukaiya</p>
+                    <button id="return-initial-btn" class="btn-return-initial">
+                        <span>Kembali ke Halaman Awal</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                            <path d="M5 12h14M13 5l7 7-7 7"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal Lightbox Foto -->
+    <div class="modal-backdrop" id="modal">
+        <div class="modal-box">
+            <button class="modal-close" id="modal-close">&times;</button>
+            <img src="foto11.jpeg" id="modal-photo" alt="Preview Foto" class="modal-photo">
+            <span class="modal-tag" id="modal-tag">Kenangan</span>
+            <h3 id="modal-title">Harapan mamas</h3>
+            <p id="modal-desc">
+                Ucapan khusus untuk usia ke-17: semoga selalu sehat, bahagia, dan dikelilingi hal-hal baik.
+            </p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
